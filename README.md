@@ -60,12 +60,12 @@ If you find our work or dataset useful in your research,
 please consider citing our paper:
 
 ```bibtex
-@article{zhang2026flowline,
+@inproceedings{zhang2026structure,
   title={Structure--Color Disentangled Anime Hair Synthesis via Flow Line},
   author={Zhang, Tianyu and Shen, I-Chao and Xie, Haoran},
-  journal={ACM Transactions on Graphics},
-  year={2026},
-  doi={10.1145/3829340.3842227}
+  booktitle={Proceedings of the SIGGRAPH Asia 2026 Conference Papers},
+  pages={1--12},
+  year={2026}
 }
 ```
 
